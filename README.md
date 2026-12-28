@@ -1,4 +1,4 @@
-<img src="assets/spidey.png" align="left" width="28%" alt="The Hollow"/>
+<img src="assets/1798469130268.png" align="left" width="28%" alt="The Hollow"/>
 
 ### HELLO // ආයුබෝවන් // こんにちは 👋
 
